@@ -1,1 +1,0 @@
-[eqmk](https://gitea.olznet.de/eqmk/qmk_firmware/wiki)
